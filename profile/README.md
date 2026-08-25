@@ -4,8 +4,8 @@
 
 **A maior experiência de roleplay multiplayer de Skyrim em português.**
 
-[![Site](https://img.shields.io/badge/Site-skyrim.brlink.site-2b6cb0?style=for-the-badge)](https://skyrim.brlink.site)
-[![Discord](https://img.shields.io/badge/Discord-Entrar-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://skyrim.brlink.site)
+[![Site](https://img.shields.io/badge/Site-skyrim.brlink.site-2b6cb0?style=for-the-badge)](https://skyrimrp.com.br)
+[![Discord](https://img.shields.io/badge/Discord-Entrar-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://skyrimrp.com.br)
 [![Launcher](https://img.shields.io/badge/Launcher-v1.5.0-38a169?style=for-the-badge)](https://github.com/Skyrim-Roleplay-Brasil/launcher/releases)
 
 </div>
@@ -36,7 +36,7 @@ Todo o projeto — launcher, site, API e integrações — é desenvolvido e man
 
 ## 🔗 Links
 
-- 🌐 Site: [skyrim.brlink.site](https://skyrim.brlink.site)
+- 🌐 Site: [skyrim.brlink.site](https://skyrimrp.com.br)
 - 📥 Download do launcher: [Releases](https://github.com/Skyrim-Roleplay-Brasil/launcher/releases)
 
 ---
