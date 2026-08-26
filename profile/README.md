@@ -1,46 +1,36 @@
 <div align="center">
 
-# 🐉 Skyrim Roleplay Brasil
+# 🐉 Skyrim RP Brasil
 
-**A maior experiência de roleplay multiplayer de Skyrim em português.**
+**Roleplay multiplayer de Skyrim em português.**
 
-[![Site](https://img.shields.io/badge/Site-skyrim.brlink.site-2b6cb0?style=for-the-badge)](https://skyrimrp.com.br)
-[![Discord](https://img.shields.io/badge/Discord-Entrar-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://skyrimrp.com.br)
-[![Launcher](https://img.shields.io/badge/Launcher-v1.5.0-38a169?style=for-the-badge)](https://github.com/Skyrim-Roleplay-Brasil/launcher/releases)
+[![Site](https://img.shields.io/badge/Site-skyrimrp.com.br-2b6cb0?style=for-the-badge)](https://skyrimrp.com.br/)
+[![Skyrim](https://img.shields.io/badge/Skyrim-1.7.99-8b5a2b?style=for-the-badge)](https://skyrimrp.com.br/)
+[![Launcher](https://img.shields.io/badge/Launcher-v1.6.3-38a169?style=for-the-badge)](https://github.com/Skyrim-Roleplay-Brasil/launcher/releases/tag/v1.6.3)
 
 </div>
 
----
+## Estado público
 
-## 🌍 Sobre o projeto
+| Componente | Versão estável |
+|---|---|
+| Skyrim | 1.7.99 (`1.7.99.0`) |
+| Perfil do cliente | `client-1.7.99` |
+| Launcher | 1.6.3 |
 
-O **Skyrim Roleplay Brasil** (Reino Alto) é um servidor de **roleplay multiplayer** rodando sobre o *The Elder Scrolls V: Skyrim Special Edition*. Reunimos a comunidade brasileira em um mundo persistente, onde cada jogador vive sua própria história dentro de Skyrim.
+O projeto está em beta. Recursos em laboratório, staging ou canary não são anunciados aqui como disponíveis.
 
-Todo o projeto — launcher, site, API e integrações — é desenvolvido e mantido pela nossa equipe, focado em uma experiência **simples de instalar e 100% em português**.
+## Repositórios
 
-## 📦 Repositórios
+| Repositório | Classificação |
+|---|---|
+| [launcher](https://github.com/Skyrim-Roleplay-Brasil/launcher) | Manifestos públicos, documentação e releases do Launcher |
+| [site](https://github.com/Skyrim-Roleplay-Brasil/site) | Snapshot público legado da wiki; não é a origem do site PHP em produção |
 
-| Repositório | Descrição |
-|-------------|-----------|
-| [**launcher**](https://github.com/Skyrim-Roleplay-Brasil/launcher) | Launcher oficial do servidor — instala mods, atualiza automaticamente e conecta ao jogo. |
+## Como jogar
 
-> Mais repositórios (site, API e ferramentas) serão adicionados aqui conforme forem organizados.
+1. Tenha o Skyrim original pela Steam na versão `1.7.99.0`.
+2. Baixe o [Launcher 1.6.3 oficial](https://github.com/Skyrim-Roleplay-Brasil/launcher/releases/tag/v1.6.3).
+3. Acesse o [site oficial](https://skyrimrp.com.br/) e siga o fluxo de whitelist.
 
-## 🚀 Como jogar
-
-1. Baixe o **[Launcher oficial](https://github.com/Skyrim-Roleplay-Brasil/launcher/releases)**.
-2. Instale e faça login com sua conta.
-3. O launcher baixa e configura tudo automaticamente — é só clicar em **Jogar**.
-
-> É necessário possuir o **Skyrim Special Edition** original instalado.
-
-## 🔗 Links
-
-- 🌐 Site: [skyrim.brlink.site](https://skyrimrp.com.br)
-- 📥 Download do launcher: [Releases](https://github.com/Skyrim-Roleplay-Brasil/launcher/releases)
-
----
-
-<div align="center">
-<sub>Feito com ❤️ pela comunidade Skyrim Roleplay Brasil</sub>
-</div>
+Links oficiais: [site](https://skyrimrp.com.br/) · [download](https://skyrimrp.com.br/download) · [whitelist](https://skyrimrp.com.br/whitelist)
